@@ -4,4 +4,8 @@
   <url><loc>https://alex32q.github.io/toolnova/about.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://alex32q.github.io/toolnova/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://alex32q.github.io/toolnova/contact.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://alex32q.github.io/toolnova/word-counter.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://alex32q.github.io/toolnova/character-counter.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://alex32q.github.io/toolnova/percentage-calculator.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://alex32q.github.io/toolnova/profit-calculator.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
